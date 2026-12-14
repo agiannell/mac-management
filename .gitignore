@@ -1,5 +1,8 @@
 .DS_Store
 
+# Local Claude Code settings (symlink to the shared personal-projects file)
+.claude/settings.local.json
+
 # Personal working notes and family details
 TODO.md
 *.local.md
