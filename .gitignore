@@ -1,0 +1,20 @@
+.DS_Store
+
+# Personal working notes and family details
+TODO.md
+*.local.md
+
+# Real configs with family usernames stay on the Air
+config/*.json
+!config/example.json
+
+# Swift / Xcode
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Spike scratch output
+spikes/**/*.out
+spikes/**/before.plist
